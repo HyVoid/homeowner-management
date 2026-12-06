@@ -910,7 +910,6 @@ The workbook is designed primarily for:
 
 * Microsoft 365 desktop Excel on Windows or Mac
 * Modern Excel versions from approximately 2021 onward
-* Google Sheets import/use where supported
 
 The calculation layer relies on modern functions including:
 
@@ -1123,7 +1122,7 @@ Similarly, the capital-improvement tracking layer preserves project expenditure 
 ---
 ## Other Tools in This Series
 
-The workbook belongs to a broader family of practical Excel / Google Sheets decision-support tools focused on replacing fragmented manual workflows with structured operating systems.
+The workbook belongs to a broader family of practical Excel decision-support tools focused on replacing fragmented manual workflows with structured operating systems.
 
 Related tools in the series may cover areas such as:
 
