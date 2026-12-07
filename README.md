@@ -1,114 +1,180 @@
 # First-Year Homeowner Financial & Maintenance Excel Template
 
-**A comprehensive home financial planner and property management spreadsheet designed to calculate your true total cost of homeownership. Take control of your real estate investment by tracking mortgage amortization, household budgets, preventive home maintenance schedules, appliance warranties, and capital improvements.**
+**A homeowner financial planner and property operating workbook in Excel designed to calculate your true total cost of homeownership (TCO). Track mortgage amortization, household budgets, HOA obligations, preventive home maintenance schedules, appliance warranties, home inventory, and capital improvements in one structured model.**
 
-[![Apache License 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](#license)
-![Platform: Browser + Excel](https://img.shields.io/badge/platform-Browser%20%2B%20Excel-informational.svg)
+[![Repo License: Apache 2.0](https://img.shields.io/badge/repo%20license-Apache%202.0-blue.svg)](#license)
+![Format: Excel (.xlsx) + Browser Trial](https://img.shields.io/badge/format-Excel%20(.xlsx)%20%2B%20Browser%20Trial-informational.svg)
 ![Tool Type: Decision Support](https://img.shields.io/badge/tool-Decision%20Support-informational.svg)
 
-<img width="1109" height="790" alt="image" src="https://github.com/user-attachments/assets/e35407b6-7f02-4d80-b482-45ba0ba4da9b" />
-<img width="1194" height="790" alt="image" src="https://github.com/user-attachments/assets/3f81d42e-3c8c-4f3c-b86c-aadc0dd88012" />
-<img width="1505" height="824" alt="image" src="https://github.com/user-attachments/assets/12f07dfa-78c4-4bd8-ba24-204737ef578f" />
-<img width="913" height="790" alt="image" src="https://github.com/user-attachments/assets/ee1cb660-c059-4885-8806-4229afc88383" />
+<img width="1109" height="790" alt="Home Profile and KPI Dashboard" src="https://github.com/user-attachments/assets/e35407b6-7f02-4d80-b482-45ba0ba4da9b" />
+<img width="1194" height="790" alt="Monthly Budget and Expense Ledger" src="https://github.com/user-attachments/assets/3f81d42e-3c8c-4f3c-b86c-aadc0dd88012" />
+<img width="1505" height="824" alt="Mortgage and Operational Trackers" src="https://github.com/user-attachments/assets/12f07dfa-78c4-4bd8-ba24-204737ef578f" />
+<img width="913" height="790" alt="Annual Total Cost of Homeownership Review" src="https://github.com/user-attachments/assets/ee1cb660-c059-4885-8806-4229afc88383" />
 
-> **No signup. No installation. Free browser access. Secure your data with our downloadable Excel homeowner template for offline record-keeping and permanent financial documentation.**
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/homeowner-management/) — Explore a representative workflow for first-year homeownership tracking in your browser. This experience demonstrates the problem-solving process; it does not include the full analysis capabilities, 10-sheet architecture, or persistent record-keeping of the Excel workbook.
 >
-> **🌐 [Try the Free Online Home Budget Dashboard](https://hyvoid.github.io/homeowner-management/)** → Explore the interactive web-based property tracker
-> 
-> **📥 [Download the Homeowner Financial Tracker Excel (.xlsx)](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README)** → Get the reusable offline workbook version
+> **Use the Excel workbook:** [Get the First-Year Homeowner Excel Workbook (.xlsx)](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README) — Download the complete, reusable offline workbook for ongoing monthly operations, cross-sheet TCO aggregation, and permanent household documentation.
 
-## What It Helps You Track: Core Features & Solutions
+## Browser Demo vs. Full Excel Workbook at a Glance
 
-We designed this tool by mapping common new-homebuyer pain points directly to automated spreadsheet solutions:
+The browser trial and the downloadable Excel workbook address the same homeownership operating problem, but serve different roles. The **Browser Demo** lets you experience a representative workflow before deciding, while the **Full Excel Workbook (`.xlsx`)** is the complete 10-sheet operating system built for ongoing offline record-keeping, parameterized alerting, and cross-sheet annual financial review.
 
-| Pain Point | Solution |
-| :--- | :--- |
-| **Unpredictable Monthly Housing Costs** | **Household Budget Tracker:** Calculates your total monthly housing burden, integrating mortgage principal and interest (P&I), escrow accounts, HOA dues, utilities, and routine home repairs. |
-| **Blind Mortgage Payoffs** | **Mortgage Amortization Calculator:** Visualizes your mortgage payoff progress. Tracks interest paid, principal repaid, remaining loan balance, and the estimated interest savings from extra principal payments. |
-| **Missed Deadlines & Costly Repairs** | **Preventive Maintenance Scheduler:** Automates operational deadlines. Monitors HOA payment grace periods, seasonal maintenance due dates, and alerts you to overdue property upkeep conditions. |
-| **Lost Insurance Claims** | **Home Inventory & Asset Tracker:** Documents home asset exposure. Logs replacement values, high-value possessions, serial numbers, purchase receipts, and insurance policy references. |
-| **Untracked Renovation ROI** | **Capital Improvement Ledger:** Manages home improvement spending. Tracks contractor project budgets, actual construction costs, variance, permit numbers, and labor warranty dates. |
-| **Hidden Ownership Expenses** | **Annual Cost of Homeownership Dashboard:** Separates ordinary operating costs (sunk costs) from equity accumulation and capital expenditures (CapEx) to give you a clear, decision-ready financial overview. |
+| Capability / Component | Browser Demo (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Experiencing how the homeownership model approaches costs and tracking | Managing real household finances, deadlines, assets, and annual TCO over time |
+| **Offline Use & Data Control** | Runs in browser; use synthetic data only (see [Privacy Notice](#questions-feedback--ongoing-product-updates)) | Runs locally in desktop Excel; data stays in your own file |
+| **Save & Multi-Year Reuse** | Trial walkthrough only; not intended for permanent household records | Full local save, archiving, PDF export, and year-over-year reuse |
+| **Centralized Profile & Global Parameters (`02_HOME_PROFILE`)** | Representative preview | Full Single Source of Truth (SSOT) with 7 global control parameters |
+| **Monthly Budget & Transaction Ledger (`03_MONTHLY_BUDGET`)** | Simplified preview | Full category budgets, variance alerts, and 1,000-row ledger |
+| **Mortgage Amortization & Extra Principal (`04_MORTGAGE_TRACKER`)** | Simplified preview | Full period-by-period interest, principal, ending balance, and interest-savings estimate |
+| **HOA, Maintenance & Warranty Alert Trackers (`05`–`07`)** | Representative workflow | Full dynamic status engines (`Grace Period`, `Due Soon`, `Overdue`, `Expiring Soon`, `Expired`) |
+| **Home Inventory & Capital Improvement Ledgers (`08`–`09`)** | — or limited preview | Full asset replacement fallback, high-value counts, project variance, and CapEx classification |
+| **Cross-Sheet Annual TCO Review (`10_ANNUAL_REVIEW`)** | Simplified view | Full 5-sheet dynamic aggregation separating Opex (Sunk), Equity, and CapEx |
+| **Access & License Terms** | Free browser trial (no signup) | Commercial `.xlsx` template via [Theseus Workshop](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README) |
 
-## Quick Start Tutorial: How to Use the Home Management Spreadsheet
+## What It Helps You Track
 
-The workbook is designed around a seamless **set once → record events → review automatically** workflow. Follow these steps to build your custom home operating model.
+This workbook maps the core financial and operational pain points of new homeownership directly to structured tracking tables, automated status alerts, and annual decision outputs. *(The capabilities below describe the full Excel workbook; the browser trial demonstrates a representative portion of this workflow.)*
 
-### Step 1: Configure Your Property Baseline & Escrow Settings
-Start by establishing your real estate baseline. Input your property purchase price, closing date, original mortgage amount, fixed or adjustable interest rate, loan term, escrow allocations, annual property taxes, homeowners insurance premiums, and HOA fees. 
-*Pro Tip: Global settings allow you to customize currency symbols, budget overrun thresholds, and emergency cash reserve months.*
-
-### Step 2: Input Mortgage Data, Invoices & Household Expenses
-Instead of rebuilding financial statements, simply log events as they happen. Add your monthly mortgage payments into the amortization tracker. Log utility bills and contractor invoices into the expense ledger. Transfer your existing appliance warranties and seasonal HVAC maintenance schedules into their respective tracking modules.
-
-### Step 3: Generate Automated Financial Metrics & Dashboards
-Let the spreadsheet's calculation layer do the heavy lifting. Maintenance tasks will automatically shift status to `Due Soon` or `Overdue`. Warranty records trigger `Expiring Soon` alerts. Your property dashboard will instantly calculate spending variance and separate your permanent home equity from sunk interest expenses.
-
-### Step 4: Export Your Reusable Excel Template (CTA)
-Once you have tested the workflow in your browser and seen how easy it is to manage your property data, download the permanent file. 
-👉 **[Download the Homeowner Excel Template Here](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README) to save your progress, secure your financial data offline, and reuse the workbook month after month.**
-
-## Why I Built This Real Estate Operating Model
-
-The first year of homeownership creates a fragmented property management problem. 
-
-Your mortgage amortization schedule is in one portal. Utility bills and property tax assessments arrive in the mail. Homeowner Association (HOA) ledgers sit on a separate website. Preventive maintenance is usually only remembered when a plumbing fixture breaks or a roof leaks. Major capital improvements turn into a messy folder of contractor invoices, permit numbers, and scattered receipts.
-
-While none of those records are wrong, they exist in silos. A homeowner might know their $3,200 monthly payment, but fail to realize their *actual* monthly housing burden is $4,500 after factoring in CapEx reserves and utility inflation. They might spend $18,000 on renovations, but struggle at tax time to distinguish tax-deductible capital improvements from ordinary house repairs.
-
-This spreadsheet transforms disconnected real estate documents into a cohesive, reusable **homeowner operating model**. Instead of relying on memory, the system turns raw dates into explicit operational states: **Upcoming, Due Soon, Overdue, Active, Expiring Soon, or Expired**. 
-
-## Overcoming Common Homeownership Challenges
-
-| Homeowner Challenge (Pain Point) | Traditional Method (Without Home Management Software) | Optimized Workflow (With Our Excel Template) |
+| User Question / Pain Point | What the Workbook Handles | Decision or Output Supported |
 | :--- | :--- | :--- |
-| **Fragmented Housing Expenses** | Mortgage, HOA dues, property taxes, and utility bills are audited in separate bank statements. | Major recurring and variable housing costs are aggregated into a single cash-flow operating model. |
-| **Hidden Equity Metrics** | A flat monthly payment makes sunk interest expenses and equity accumulation look identical. | Automatically amortizes interest vs. principal, tracks extra payments, and updates real-time loan balances. |
-| **Deferred Property Maintenance** | Preventive seasonal upkeep is only remembered after expensive equipment failures. | Automated recurring schedules calculate the next service due date and trigger visual warning states. |
-| **Expired Appliance Warranties** | Coverage exists in a messy filing cabinet, but expiration dates are frequently missed. | Warranty dates are converted into an active operational tracker with automated expiration warnings. |
-| **Distorted Renovation Budgets** | Routine repairs and major capital projects are lumped into one undifferentiated spending category. | Improvement ledgers independently track project budgets, actual costs, contractor details, and labor warranties. |
-| **Complex Year-End Tax Prep** | Financial records must be manually gathered, sorted, and calculated from multiple web portals. | The annual review dashboard instantly consolidates operating costs, interest, repairs, and CapEx for easy reporting. |
+| **What is my true monthly housing burden?** | **Household Budget Tracker (`03_MONTHLY_BUDGET`):** Consolidates recurring and variable housing outlays—utilities, maintenance, repairs, supplies—against category budgets and a centralized overrun threshold. | Identifies budget drift (`Within Budget`, `Warning`, `Over Budget`) alongside mandatory mortgage, escrow, and HOA baseline costs. |
+| **How much of my mortgage payment actually builds equity?** | **Mortgage Amortization Tracker (`04_MORTGAGE_TRACKER`):** Separates scheduled P&I into interest and principal, tracks escrow, logs extra principal payments, and updates remaining loan balance automatically. | Distinguishes sunk financing cost from debt reduction and estimates interest savings from extra principal contributions. |
+| **Which HOA bills, maintenance tasks, or warranties need action now?** | **HOA, Maintenance & Warranty Trackers (`05`–`07`):** Applies centralized grace-period and warning-day parameters to due dates, recurring service intervals, and coverage durations. | Converts raw dates into explicit operational priorities (`Grace Period`, `Late`, `Due Soon`, `Overdue`, `Expiring Soon`, `Expired`). |
+| **What is my household asset exposure for insurance claims?** | **Home Inventory Register (`08_HOME_INVENTORY`):** Logs purchase prices, replacement valuations (with automatic purchase-price fallback), serial numbers, locations, and receipt references. | Calculates total effective replacement value and high-value asset counts to support coverage checks and claim documentation. |
+| **Are renovations blowing the budget or distorting living costs?** | **Capital Improvement Ledger (`09_HOME_IMPROVEMENT`):** Tracks contractor bids, actual costs, budget variance, permits, labor warranties, and classification (`Capital Improvement` vs. `Major Repair`). | Controls renovation overruns and separates capital improvement documentation from everyday operating expenses. |
+| **What did owning this home actually cost me this year?** | **Annual TCO Review (`10_ANNUAL_REVIEW`):** Aggregates mortgage, HOA, household operating ledgers, and improvement records by selected review year. | Separates **Opex (Sunk Cost)**, **Equity Accumulated**, and **Capital Improvements (CapEx)** into one decision-ready annual summary. |
 
-## Ideal User Profiles & Specific Use Cases
+## Quick Start Workflow
 
-This spreadsheet tool is engineered to support a variety of real estate and financial scenarios:
+The Excel workbook follows an event-driven **set once → record events → review exceptions → analyze annually** workflow so you do not have to rebuild financial statements each month.
 
-* **First-Time Homebuyers using a Home Budget Template:** Perfect for individuals transitioning from renting to buying who need to accurately forecast their new, expanded monthly living expenses and build emergency repair reserves.
-* **Real Estate Agents seeking a Client Closing Gift Spreadsheet:** A high-value, practical digital download that realtors can provide to buyers at closing to help them manage their new property effectively.
-* **Financial Planners looking for a Real Estate Portfolio Tracker:** An organized asset-tracking framework that financial advisors can share with clients to accurately calculate their net worth and housing debt-to-income ratios.
-* **DIY Property Managers using Excel for Maintenance Logs:** Ideal for organized owner-occupants or "house-hackers" who want a lightweight, professional-grade alternative to expensive property management software.
+### Step 1: Configure Property Baseline & Global Parameters (`02_HOME_PROFILE`)
+Enter your purchase price, closing date, original mortgage amount, interest rate, loan term, escrow allocation, property tax/insurance assumptions, and HOA fees. Review the seven centralized parameters (currency symbol, maintenance and warranty warning windows, HOA grace period, budget overrun threshold, emergency reserve months, and review year). The workbook immediately calculates your scheduled monthly P&I, mandatory monthly baseline, and recommended emergency reserve.
 
-**No advanced spreadsheet expertise is required. [Open the free web-based version](https://hyvoid.github.io/homeowner-management/) to start organizing your home today, or [Download the Excel Template](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README) for a persistent, private offline workspace.**
+### Step 2: Record Operational Events as They Happen (`03`–`09`)
+Update only the relevant ledger when a financial or property event occurs:
 
-## About
+| Event | Worksheet to Update |
+| :--- | :--- |
+| Monthly mortgage or extra principal payment | `04_MORTGAGE_TRACKER` |
+| Regular HOA dues or special assessment | `05_HOA_TRACKER` |
+| Electricity, gas, water, internet, routine maintenance, or repair bill | `03_MONTHLY_BUDGET` |
+| Completed preventive maintenance task | `06_MAINTENANCE_TRACKER` |
+| New appliance warranty or service contract | `07_WARRANTY_TRACKER` |
+| High-value household asset or receipt record | `08_HOME_INVENTORY` |
+| Home renovation or major repair project | `09_HOME_IMPROVEMENT` |
 
-I build lightweight trackers and decision-support tools for situations where there are too many moving parts to hold in your head, but not enough complexity to justify a full enterprise system.
+### Step 3: Review Automated Exceptions & the Daily Dashboard
+Without manual refreshes or formula dragging, the calculation layer converts entered dates and amounts into active signals. Check your trackers for `Overdue`, `Late`, `Due Soon`, `Expiring Soon`, and `Over Budget` flags, and review `02_HOME_PROFILE` for an at-a-glance snapshot of elapsed ownership time, remaining loan balance, mandatory monthly baseline, and reserve target.
 
-The central question is simple:
+### Step 4: Complete the Year-End Annual TCO Review (`10_ANNUAL_REVIEW`)
+At year-end (or during periodic check-ins):
+1. Confirm the target review year in `C3`.
+2. Enter an estimated year-end market value in `C4`.
+3. Review total cash outflow broken down by cost category, operating sunk cost, equity built through principal repayment, and capital improvement spending.
+4. Export `10_ANNUAL_REVIEW` to PDF if you want a permanent year-end snapshot.
 
-> **What information needs to be in one place to make the next decision confidently?**
+> **Note on the Browser Trial:** You can preview the core workflow logic and sample cost breakdown directly in the [interactive browser trial](https://hyvoid.github.io/homeowner-management/). Full 10-sheet tracking, persistent local storage, custom parameter governance, and complete cross-sheet annual aggregation require the [Excel workbook (`.xlsx`)](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README).
 
-The First-Year Homeowner Financial & Operating Workbook applies that approach to homeownership. It connects financial records, operational deadlines, household assets, and improvement spending into one practical framework without turning the workflow into a software implementation project.
+## The Business Logic & Methodology
 
----
+The workbook is built around a straightforward operating principle: **record physical and financial facts once, then let centralized rules continuously convert them into decisions.**
+
+Five core mechanisms power that workflow:
+- **Variance analysis** surfaces monthly category and renovation budget drift while spending is still controllable.
+- **Threshold alerting** turns passive dates into explicit operational exceptions across HOA payments, maintenance schedules, and warranties.
+- **Amortization separation** isolates financing interest from principal reduction so cash outflow is not mistaken for wealth lost.
+- **Opex vs. CapEx classification** prevents one-off renovations from distorting recurring cost-of-living analysis.
+- **Annual cross-sheet aggregation** consolidates five operational ledgers into one structured Total Cost of Homeownership (TCO) view.
+
+### The Operating Logic Behind First-Year Homeownership (and 3 Costly Blind Spots)
+
+> **Homeownership should be managed as an operating system, not a folder of disconnected bills.**
+
+In the first year after closing, records naturally fragment across mortgage portals, utility statements, HOA websites, contractor invoices, and paper warranties. Even diligent homeowners fall into three recurring analytical blind spots:
+
+#### 1. Treating the Mortgage Payment as the True Cost ("Cash Outflow = Sunk Cost")
+- **What happens in practice:** A homeowner looks at a $3,200 monthly mortgage payment and treats the entire payment as the monthly cost of owning the house—or ignores how extra principal payments change the debt trajectory.
+- **Why the common approach fails:** Cash outflow and economic cost are different measures. A single mortgage payment blends financing interest (sunk cost), principal repayment (debt reduction / equity accumulation), and escrow funding (property taxes and insurance).
+- **The consequence:** Ownership appears to consume more permanent wealth than it actually does, while true recurring operating expenses outside the mortgage (utilities, HOA, repairs, maintenance) stay under-examined.
+- **How this workbook addresses it:** `04_MORTGAGE_TRACKER` amortizes each period into interest, scheduled principal, extra principal, and escrow, and `10_ANNUAL_REVIEW` reports **Opex (Sunk)** separately from **Equity Built**.
+
+#### 2. Treating a Maintenance Schedule as a Static Checklist ("On the List = Under Control")
+- **What happens in practice:** A homeowner writes down seasonal tasks—HVAC servicing, gutter cleaning, water heater flushing—in a note or basic spreadsheet and assumes having the checklist prevents missed upkeep.
+- **Why the common approach fails:** Preventive maintenance is time-dependent. A static list cannot answer when the next service is actually due or how close a task is to becoming overdue.
+- **The consequence:** Tasks silently slip past their service interval until equipment fails, turning inexpensive routine maintenance into emergency repair bills—while appliance warranties quietly expire in a filing cabinet.
+- **How this workbook addresses it:** `06_MAINTENANCE_TRACKER` and `07_WARRANTY_TRACKER` use `EDATE` intervals and centralized warning parameters (`PARAM_MAINT_WARN_DAYS`, `PARAM_WARR_WARN_DAYS`) to continuously classify every item as `Upcoming`/`Active`, `Due Soon`/`Expiring Soon`, or `Overdue`/`Expired`.
+
+#### 3. Confusing Total Improvement Spending with Permanent Ownership Cost ("CapEx Distortion")
+- **What happens in practice:** A homeowner spends $14,500–$25,000 on a kitchen upgrade or roof replacement during year one and drops the invoice into the same general household expense total as utility bills and plumbing fixes.
+- **Why the common approach fails:** Major capital improvements and routine repairs have different financial, budgeting, and long-term documentation implications.
+- **The consequence:** Recurring annual housing costs look artificially inflated, renovation overruns go unmeasured against original contractor quotes, and documentation needed later for property records or tax-basis review with a professional gets lost.
+- **How this workbook addresses it:** `09_HOME_IMPROVEMENT` independently tracks project budgets, actual costs, variance percentages, contractor details, permits, labor warranties, and `Capital Improvement` vs. `Major Repair` classification, then surfaces CapEx as its own analytical line in `10_ANNUAL_REVIEW`.
+
+### Why Understanding Homeownership Economics Is Easy — But Applying It Yourself Breaks Down
+
+Understanding the difference between interest, principal, Opex, and CapEx is straightforward in theory. Maintaining that accuracy across a full year in a hand-built spreadsheet breaks down because several operational variables must stay synchronized at once:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Shared property & threshold assumptions** | Interest rates, review years, currency formats, and warning windows get typed manually into multiple tabs and fall out of sync when updated. | `02_HOME_PROFILE` acts as the Single Source of Truth (SSOT) with 7 centralized `PARAM_*` controls referenced across all downstream formulas. |
+| **Running mortgage balances & extra payments** | Hard-coded amortization schedules break when actual payment dates shift or extra principal is added, often creating negative balances or wrong interest splits. | `04_MORTGAGE_TRACKER` recalculates period interest from the prior ending balance, caps principal against remaining debt (`MIN`), and guards against negative balances (`MAX(0,...)`). |
+| **Time-driven deadlines across categories** | Maintenance intervals, warranty expirations, and HOA grace periods require manual date checking across separate tabs, causing missed windows. | Dynamic status formulas combine `EDATE`, `TODAY()`, and centralized lead-time parameters to flag exceptions automatically. |
+| **Missing replacement valuations** | Household asset lists show incomplete or zero insurance exposure when owners record purchase prices but haven't researched current replacement costs. | `08_HOME_INVENTORY` applies an automatic replacement-value fallback, using replacement valuation when present and purchase price otherwise. |
+| **Year-filtered cross-sheet consolidation** | Year-end totals require error-prone manual summing across separate tabs, easily double-counting HOA dues or mixing multi-year transactions. | `10_ANNUAL_REVIEW` dynamically aggregates 5 trackers filtered by the selected review year (`C3`) into a standardized Opex / Equity / CapEx matrix. |
+| **Ongoing ledger expansion** | Adding new monthly transactions or tasks requires dragging formulas down manually, leading to broken ranges and `#VALUE!` errors on blank rows. | Built on Excel Tables, modern dynamic-array functions (`LET`, `MAP`, `LAMBDA`, `VSTACK`), and blank-row guards (`IF(...="","",...)`). |
+
+### Everyday DIY Spreadsheets vs. This Workbook
+
+Many homeowners start with bank statements, notes apps, or a simple monthly expense tab. Those work well for basic bill logging, but show clear limits once financing, upkeep, assets, and renovations intersect:
+
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Tracking total housing cash flow** | Mortgage, HOA dues, property taxes, and utilities are reviewed separately across bank portals and basic budget tabs. | Aggregates recurring mandatory baselines and variable household categories into one cash-flow operating model (`02`–`05`). |
+| **Monitoring mortgage equity progress** | Flat monthly payments make sunk interest and equity accumulation look identical unless manually reconciled with lender statements. | Splits each recorded payment into interest, principal, escrow, and extra principal while updating the remaining loan balance (`04_MORTGAGE_TRACKER`). |
+| **Staying ahead of home maintenance** | Static checklists or calendar reminders rely on manual rescheduling after each service. | Calculates the next due date automatically from the last completion date and recurrence frequency, surfacing `Due Soon` and `Overdue` alerts (`06_MAINTENANCE_TRACKER`). |
+| **Protecting appliance warranties** | Paper receipts and PDFs sit in folders until an appliance fails—often after coverage has lapsed. | Converts purchase/installation dates and durations into live expiration countdowns with configurable warning windows (`07_WARRANTY_TRACKER`). |
+| **Controlling renovation budgets** | Routine repairs and major projects are combined into one home-spending column without contractor or permit tracking. | Tracks project budget, actual spend, variance %, permits, warranties, and CapEx vs. Major Repair classification separately (`09_HOME_IMPROVEMENT`). |
+| **Preparing year-end financial summaries** | Gathering annual totals means manually filtering and reconciling multiple portals and spreadsheets at year-end. | Consolidates operating sunk costs, mortgage principal equity, and capital improvements automatically for the selected review year (`10_ANNUAL_REVIEW`). |
+
+## Who It's Built For & Supported Scenarios
+
+This workbook is designed for individuals and advisors who need an organized, lightweight property operating model without enterprise property-management software:
+
+- **First-Time Homebuyers:** Transitioning from renting to owning and needing a realistic view of total monthly housing burden, emergency repair reserves, and first-year ownership costs.
+- **Organized Owner-Occupants & DIY Property Managers:** Homeowners (including owner-occupied house-hackers) who want structured maintenance logs, warranty alerts, asset inventories, and renovation ledgers in Excel.
+- **Real Estate Agents:** Looking for a practical post-closing resource to share with buyers to help them organize mortgage, HOA, warranty, and upkeep records after settlement.
+- **Financial Planners & Advisors:** Seeking a transparent household asset and housing-cost framework to help clients separate sunk housing costs from equity accumulation and capital expenditures.
+
+### Important Limitations & Scope Boundaries
+
+This workbook is a **decision-support and personal operating-control tool**. It is **not** a replacement for:
+- Official lender mortgage statements, escrow analyses, or formal payoff quotes.
+- Professional accounting software or multi-entity bookkeeping systems.
+- Insurance policies, formal appraisals, or insurer replacement-cost determinations.
+- Legal, tax, engineering, or licensed contractor advice.
+
+**Specific analytical qualifications:**
+- **Extra-payment interest savings:** Calculated in `04_MORTGAGE_TRACKER` as a simplified financial approximation based on total extra principal, annual rate, and remaining horizon—not a lender-issued amortization payoff quote.
+- **Capital improvement classification:** `09_HOME_IMPROVEMENT` preserves `Capital Improvement` vs. `Major Repair` tags and documentation references for analytical clarity; always verify tax-basis treatment with a qualified tax professional.
+- **Excel version requirement:** Uses modern Excel dynamic-array and functional formulas (`LET`, `MAP`, `LAMBDA`, `XLOOKUP`, `VSTACK`), requiring **Microsoft 365** or **Excel 2021+**. Earlier versions (Excel 2019 and older) may display `_xlfn.` errors.
 
 ## Technical Details
 
 <details>
-<summary>For technical reviewers, Excel practitioners, and collaborators</summary>
+<summary>Expand for workbook architecture, example scenario, formula reference, data dictionary, validation rules, and troubleshooting</summary>
 
 ### Workbook Architecture
 
-The workbook is organized into **four functional modules and ten worksheets**. The architecture follows a directional flow from master configuration and source records into calculation logic and finally into annual decision reporting.
+The Excel workbook is organized into **4 functional modules and 10 worksheets**, following a directional data flow from master configuration and source records into calculation logic and annual decision reporting.
 
-| Module                                 | Sheets                                                                                                                                         | Primary Role                                                                                      |
-| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| **Module 1 — Configuration & Profile** | `01_START_HERE`<br>`02_HOME_PROFILE`                                                                                                           | System instructions, home master data, global parameters, emergency contacts, and high-level KPIs |
-| **Module 2 — Daily Operations**        | `03_MONTHLY_BUDGET`                                                                                                                            | Monthly category budgets and the transaction ledger                                               |
-| **Module 3 — Specialized Trackers**    | `04_MORTGAGE_TRACKER`<br>`05_HOA_TRACKER`<br>`06_MAINTENANCE_TRACKER`<br>`07_WARRANTY_TRACKER`<br>`08_HOME_INVENTORY`<br>`09_HOME_IMPROVEMENT` | Mortgage, HOA, maintenance, warranty, household assets, and improvement records                   |
-| **Module 4 — Decision Review**         | `10_ANNUAL_REVIEW`                                                                                                                             | First-year total cost of homeownership and annual decision analysis                               |
-
-The central architecture is:
+| Module | Sheets | Primary Role |
+| :--- | :--- | :--- |
+| **Module 1 — Configuration & Profile** | `01_START_HERE`<br>`02_HOME_PROFILE` | System instructions, home master data, global parameters, emergency contacts, and high-level KPIs |
+| **Module 2 — Daily Operations** | `03_MONTHLY_BUDGET` | Monthly category budgets and the transaction ledger |
+| **Module 3 — Specialized Trackers** | `04_MORTGAGE_TRACKER`<br>`05_HOA_TRACKER`<br>`06_MAINTENANCE_TRACKER`<br>`07_WARRANTY_TRACKER`<br>`08_HOME_INVENTORY`<br>`09_HOME_IMPROVEMENT` | Mortgage, HOA, maintenance, warranty, household assets, and improvement records |
+| **Module 4 — Decision Review** | `10_ANNUAL_REVIEW` | First-year total cost of homeownership and annual decision analysis |
 
 ```text
                     ┌──────────────────────────────┐
@@ -125,7 +191,7 @@ The central architecture is:
                     │ 05 HOA Tracker               │
                     │ 06 Maintenance Tracker       │
                     │ 07 Warranty Tracker          │
-                    │ 08 Home Inventory             │
+                    │ 08 Home Inventory            │
                     │ 09 Home Improvement          │
                     └──────────────┬───────────────┘
                                    │
@@ -145,224 +211,61 @@ The central architecture is:
                                    ▼
                     ┌──────────────────────────────┐
                     │      10_ANNUAL_REVIEW        │
-                    │ TCO + Opex + Equity + Capex │
+                    │ TCO + Opex + Equity + Capex  │
                     └──────────────────────────────┘
 ```
 
-The design uses `02_HOME_PROFILE` as the **Single Source of Truth (SSOT)** for property information and global control parameters. The detailed trackers then consume that baseline rather than independently maintaining duplicated rules.
+`02_HOME_PROFILE` serves as the **Single Source of Truth (SSOT)** for property data and global control parameters. Detailed trackers reference this baseline rather than duplicating hard-coded rules.
 
-The intended calculation model is parameterized rather than hard-coded. Warning periods, budget thresholds, currency display, emergency-reserve assumptions, and annual review year are maintained centrally and referenced by downstream calculations.
+*(Note: The GitHub Pages browser trial demonstrates a representative interactive flow of this model in the browser and does not implement the full 10-sheet workbook engine, dynamic-array table linkages, or local `.xlsx` persistence documented below.)*
 
-### Three Traps That Catch Even Experienced Homeowners
-
-#### Trap 1 — Treating the mortgage payment as the true cost
-
-**1. A decision was made.**
-
-A homeowner reviews the monthly mortgage payment and concludes that the entire payment represents the cost of owning the home.
-
-**2. The decision relied on an unnoticed faulty metric.**
-
-A mortgage payment combines interest, principal, and potentially escrow. Principal repayment is not economically equivalent to interest because principal reduces the outstanding loan balance.
-
-**3. The flaw changes the recommendation.**
-
-A homeowner may conclude that ownership is consuming more permanent wealth than it actually is, or may fail to recognize how additional principal payments change the debt trajectory.
-
-**4. Why the reasoning is incorrect.**
-
-The cash outflow and the economic cost are different measures.
-
-**5. Corrected approach.**
-
-Separate:
-
-| Component       | Interpretation                            |
-| --------------- | ----------------------------------------- |
-| Interest        | Financing cost that does not build equity |
-| Principal       | Reduction in debt / equity accumulation   |
-| Escrow          | Tax and insurance funding                 |
-| Extra Principal | Voluntary debt reduction                  |
-
-**6. Corrected decision outcome.**
-
-The annual review can distinguish **pure ownership cost** from **equity accumulated through principal repayment**, providing a more useful picture of where housing cash flow actually went.
-
-**7. Formula reference**
-
-<details>
-<summary>Mortgage payment and principal allocation</summary>
-
-```excel
-=IF(OR(D9<=0,D10<=0,D11<=0),0,PMT(D10/12,D11*12,-D9))
-```
-
-The standard payment is derived from original principal, nominal annual rate, and original loan term.
-
-For each repayment period, interest is calculated from the previous outstanding balance:
-
-```excel
-=IF(C8="","",ROUND(K7*('02_HOME_PROFILE'!$D$10/12),2))
-```
-
-Principal repayment is then determined from the scheduled P&I payment, current-period interest, and any extra principal contribution.
-
-</details>
-
-#### Trap 2 — Treating a maintenance schedule as a static checklist
-
-**1. A decision was made.**
-
-A homeowner creates a list of maintenance tasks and assumes that having the list is sufficient.
-
-**2. The decision relied on an unnoticed faulty assumption.**
-
-A static list does not answer when the next service is actually due.
-
-**3. The flaw changes the recommendation.**
-
-A task can silently become overdue while the homeowner still considers it "on the list."
-
-**4. Why the reasoning is incorrect.**
-
-Preventive maintenance is time-dependent. The operational question is not whether a task exists, but whether it is currently due.
-
-**5. Corrected approach.**
-
-Use the last completion date, maintenance frequency, and centralized warning threshold to calculate the next due date and current status.
-
-**6. Corrected decision outcome.**
-
-The tracker distinguishes `Good`, `Due Soon`, and `Overdue`, allowing maintenance work to be scheduled before the task becomes an emergency. The source design uses `EDATE` for recurring periods and the global maintenance warning parameter for status classification.
-
-**7. Formula reference**
-
-<details>
-<summary>Maintenance due-date logic</summary>
-
-```excel
-=EDATE(last_completed_date,frequency_months)
-```
-
-The resulting next due date is compared with the current date and the centralized warning threshold.
-
-</details>
-
-#### Trap 3 — Confusing total improvement spending with permanent ownership cost
-
-**1. A decision was made.**
-
-A homeowner sees a large annual improvement bill and treats the entire amount as ordinary operating expense.
-
-**2. The decision relied on an unnoticed classification problem.**
-
-A major improvement and a routine repair can have very different financial and record-keeping implications.
-
-**3. The flaw changes the recommendation.**
-
-A $25,000 improvement can make the year's housing cost appear dramatically higher than recurring ownership expenses actually were.
-
-**4. Why the reasoning is incorrect.**
-
-The workbook's model separates operating spending from capital improvement spending rather than forcing every payment into one undifferentiated annual expense number.
-
-**5. Corrected approach.**
-
-Record the project classification, contractor, budget, actual cost, permit information, completion date, and warranty information.
-
-**6. Corrected decision outcome.**
-
-The annual review can show capital improvement spending separately from recurring ownership costs, while the improvement register preserves documentation that may be relevant to future property records and tax-basis analysis.
-
-**7. Formula reference**
-
-<details>
-<summary>Improvement variance</summary>
-
-```excel
-Variance Amount = Actual Incurred Cost - Budgeted Cost
-```
-
-```excel
-Variance % = Variance Amount / Budgeted Cost
-```
-
-The workbook also retains a project classification between `Capital Improvement` and `Major Repair`.
-
-</details>
+---
 
 ### Example Scenario
 
-Consider a homeowner who purchased a property with a **$420,000 original mortgage**, a **6.25% nominal annual rate**, and a **30-year term**.
+Consider a homeowner who purchased a property with a **$420,000 original mortgage**, a **6.25% nominal annual rate**, and a **30-year term**:
 
-The standard monthly principal-and-interest payment is calculated from those loan assumptions rather than manually entered. The homeowner then records actual monthly payments, escrow amounts, and any additional principal payments.
+- Scheduled monthly P&I is calculated automatically from the loan profile rather than entered manually. Actual monthly payments, escrow allocations, and any extra principal contributions are logged in `04_MORTGAGE_TRACKER`.
+- HOA dues are tracked separately in `05_HOA_TRACKER` with grace-period visibility.
+- Electricity, natural gas, water, internet, routine maintenance, unplanned repairs, and supplies are logged in `03_MONTHLY_BUDGET`.
+- Preventive HVAC servicing is scheduled with its recurrence period in `06_MAINTENANCE_TRACKER`, while a water heater warranty is logged with its purchase date and duration in `07_WARRANTY_TRACKER`.
+- A **$14,500 kitchen improvement** is tracked in `09_HOME_IMPROVEMENT` with its original budget, actual spend, contractor, completion date, and `Capital Improvement` classification.
 
-During the same year:
+At year-end, `10_ANNUAL_REVIEW` consolidates all five source ledgers so the homeowner can answer four clear questions without manual reconciliation:
+1. **What did owning this home actually cost me?** (Opex / Sunk Cost)
+2. **How much of my cash outflow became equity or property improvements?** (Principal Repaid + CapEx)
+3. **What operational risks need attention now?** (Overdue / Due Soon / Expiring Soon / Over Budget)
+4. **What should I adjust before the next year begins?** (Budget, reserve horizon, or extra principal strategy)
 
-* HOA payments are recorded separately from ordinary household spending.
-* Electricity, water, gas, internet, maintenance, repairs, supplies, and other costs are recorded in the monthly expense ledger.
-* A preventive HVAC service is recorded with its recurrence period.
-* A water heater warranty is recorded with its purchase or installation date and coverage period.
-* A $14,500 kitchen improvement is recorded with its budget, actual cost, contractor, completion date, and project classification.
-
-At year-end, the homeowner does not need to manually rebuild the year's housing economics.
-
-The annual review consolidates mortgage interest, mortgage principal, escrow, HOA, utilities, routine maintenance, unplanned repairs, capital improvements, and other operating categories into a structured view. The resulting analysis separates **money consumed by ownership** from **principal converted into equity** and from **capital spending recorded as improvements**.
-
-The practical question therefore changes from:
-
-> "How much did my house cost me this year?"
-
-to:
-
-> "How much did I permanently spend, how much debt did I retire, how much did I invest back into the property, and where did the operating cost actually come from?"
-
-That distinction is the core decision value of the workbook.
+---
 
 ### Formula Reference
 
-<details>
-<summary>02_HOME_PROFILE — Core profile calculations</summary>
+#### `02_HOME_PROFILE` — Core Profile Calculations
 
-**Monthly P&I**
-
+**Monthly P&I:**
 ```excel
 =IF(OR(D9<=0,D10<=0,D11<=0),0,PMT(D10/12,D11*12,-D9))
 ```
 
-Calculates the scheduled monthly principal-and-interest payment from original principal, annual nominal rate, and loan term.
-
-**Days elapsed**
-
+**Days Elapsed:**
 ```excel
 =IF(ISBLANK(D4),0,MAX(0,TODAY()-D4))
 ```
 
-Measures elapsed ownership days from the closing date.
-
-**Monthly mandatory baseline**
-
+**Monthly Mandatory Baseline:**
 ```excel
 =SUM(D12,D13,D16)
 ```
 
-Combines scheduled P&I, escrow, and HOA into the baseline monthly mandatory housing burden.
-
-**Emergency reserve**
-
+**Emergency Reserve:**
 ```excel
 =L5*$G$8
 ```
 
-Uses the centralized emergency-month parameter rather than embedding a fixed reserve period.
+#### `03_MONTHLY_BUDGET` — Expense Aggregation & Status
 
-</details>
-
-<details>
-<summary>03_MONTHLY_BUDGET — Expense aggregation</summary>
-
-**Annual actual by category**
-
+**Annual Actual by Category:**
 ```excel
 =MAP(B5:B16,LAMBDA(cat,
     SUMIFS(
@@ -373,10 +276,7 @@ Uses the centralized emergency-month parameter rather than embedding a fixed res
 ))
 ```
 
-Aggregates transaction amounts by expense category and the selected annual review year.
-
-**Budget status**
-
+**Budget Status (driven by `PARAM_BUDGET_OVER_PCT`):**
 ```excel
 =MAP(D5:D16,E5:E16,LAMBDA(budget,actual,
     IF(
@@ -395,15 +295,9 @@ Aggregates transaction amounts by expense category and the selected annual revie
 ))
 ```
 
-The overrun threshold is controlled centrally through `PARAM_BUDGET_OVER_PCT`.
+#### `04_MORTGAGE_TRACKER` — Amortization
 
-</details>
-
-<details>
-<summary>04_MORTGAGE_TRACKER — Amortization</summary>
-
-**First-period interest**
-
+**First-Period Interest:**
 ```excel
 =IF(C7="","",
     ROUND(
@@ -414,8 +308,7 @@ The overrun threshold is controlled centrally through `PARAM_BUDGET_OVER_PCT`.
 )
 ```
 
-**Subsequent-period interest**
-
+**Subsequent-Period Interest:**
 ```excel
 =IF(C8="","",
     ROUND(
@@ -425,30 +318,16 @@ The overrun threshold is controlled centrally through `PARAM_BUDGET_OVER_PCT`.
 )
 ```
 
-**Ending balance**
-
+**Ending Balance (Period 1; subsequent rows reference prior balance):**
 ```excel
 =IF(C7="","",
     MAX(0,'02_HOME_PROFILE'!$D$9-I7)
 )
 ```
 
-For subsequent periods, the prior period's ending balance becomes the starting point for the next calculation.
+#### `05_HOA_TRACKER` — Payment Status
 
-**Estimated interest savings**
-
-The workbook uses a simplified estimate based on total extra principal, annual rate, and remaining loan horizon. This is an estimation aid rather than a lender-issued payoff calculation.
-
-</details>
-
-#### 05_HOA_TRACKER — HOA Payment Status
-
-**Purpose:**
-Track regular HOA dues and special assessments while automatically distinguishing on-time payment, grace-period exposure, and late payment risk.
-
-The tracker separates ordinary recurring dues from special assessments so that predictable operating costs are not mixed with exceptional cash requirements. The payment-status calculation uses the centralized `PARAM_HOA_GRACE_DAYS` threshold rather than embedding a fixed grace period in the formula.
-
-**Core logic:**
+Uses centralized `PARAM_HOA_GRACE_DAYS` to distinguish `Paid`, `Paid Late`, `Open`, `Grace Period`, and `Late`:
 
 ```excel
 =LET(
@@ -471,29 +350,17 @@ The tracker separates ordinary recurring dues from special assessments so that p
 )
 ```
 
-**Decision behavior:**
+| Condition | Status | Operational Meaning |
+| :--- | :--- | :--- |
+| Payment recorded on or before due date | `Paid` | No payment timing exception |
+| Payment recorded after due date | `Paid Late` | Historical lateness retained |
+| Due date passed within grace period | `Grace Period` | Immediate attention required before severe late status |
+| Grace period exceeded without payment | `Late` | High-priority payment exception |
+| Due date not yet arrived | `Open` | Future obligation |
 
-| Condition                                                | Status         | Operational Meaning                                                        |
-| -------------------------------------------------------- | -------------- | -------------------------------------------------------------------------- |
-| Payment recorded on or before due date                   | `Paid`         | No payment timing exception                                                |
-| Payment recorded after due date                          | `Paid Late`    | Historical lateness is retained                                            |
-| Due date passed but still within configured grace period | `Grace Period` | Immediate attention required, but not yet classified as severe late status |
-| Grace period exceeded without payment                    | `Late`         | High-priority payment exception                                            |
-| Due date has not arrived                                 | `Open`         | Future obligation                                                          |
+#### `06_MAINTENANCE_TRACKER` — Recurring Scheduling
 
-The source architecture explicitly identifies `MAP + SWITCH` as the dynamic mechanism for HOA payment-status determination and confirms the output fields for payment status, delay days, annual HOA paid, and special assessments.
-
----
-
-#### 06_MAINTENANCE_TRACKER — Recurring Maintenance Scheduling
-
-**Purpose:**
-Convert a static maintenance checklist into a time-based operating control system.
-
-Instead of asking only whether a maintenance task exists, the tracker calculates when it should happen next and whether the task is already overdue, approaching its due date, or still comfortably ahead of schedule. The maintenance warning threshold is controlled by `PARAM_MAINT_WARN_DAYS`, with a default of 30 days.
-
-**Core calculation pattern:**
-
+**Next Due Date:**
 ```excel
 =IF(
     F7="",
@@ -511,25 +378,12 @@ Instead of asking only whether a maintenance task exists, the tracker calculates
 )
 ```
 
-Where:
-
-* `F7` = last completed date
-* `G7` = frequency value
-* `H7` = frequency unit
-* `EDATE` converts the maintenance interval into a future execution date.
-
-**Days-to-due calculation:**
-
+**Days to Due:**
 ```excel
-=IF(
-    G7="",
-    "",
-    G7-TODAY()
-)
+=IF(G7="","",G7-TODAY())
 ```
 
-**Status model:**
-
+**Status Model (controlled by `PARAM_MAINT_WARN_DAYS`, default 30 days):**
 ```text
 Days to Due
      │
@@ -540,19 +394,9 @@ Days to Due
      └── > Warning Days ─────► Upcoming
 ```
 
-The resulting operating signal is intentionally simple: an overdue maintenance item should trigger an action, while a due-soon item should trigger scheduling or procurement before the task becomes overdue. The source identifies `EDATE` plus the centralized warning threshold as the core implementation mechanism.
+#### `07_WARRANTY_TRACKER` — Lifecycle Control
 
----
-
-#### 07_WARRANTY_TRACKER — Warranty Lifecycle Control
-
-**Purpose:**
-Prevent warranty rights from silently expiring.
-
-Warranty records combine the acquisition/installation date with the warranty duration to derive an expiration date. The system then continuously compares the remaining days against the configured warning threshold.
-
-**Expiration-date pattern:**
-
+**Expiration Date:**
 ```excel
 =IF(
     C7="",
@@ -570,8 +414,7 @@ Warranty records combine the acquisition/installation date with the warranty dur
 )
 ```
 
-**Warranty status:**
-
+**Warranty Status (controlled by `PARAM_WARR_WARN_DAYS`, default 60 days):**
 ```excel
 =LET(
     days_left_col, H7:INDEX(H:H, MAX(7, COUNTA(B:B)+5)),
@@ -594,20 +437,9 @@ Warranty records combine the acquisition/installation date with the warranty dur
 )
 ```
 
-The source specifies the same lifecycle model: negative remaining days become `Expired`; positive days within the configured warning window become `Expiring Soon`; otherwise the warranty remains `Active`.
+#### `08_HOME_INVENTORY` — Replacement Value Fallback
 
-This matters operationally because a warranty is not merely a document archive. It is a time-limited service entitlement. The workbook turns the expiration date into an actionable control signal.
-
----
-
-#### 08_HOME_INVENTORY — Replacement Value Fallback
-
-**Purpose:**
-Maintain a structured household asset register with replacement-value visibility and supporting purchase documentation.
-
-The inventory table records item name, room/area, category, purchase date, purchase price, replacement valuation, brand/model, serial number, and receipt/document reference. The calculated effective replacement value uses a fallback rule when a separate replacement estimate has not been supplied.
-
-**Effective replacement value:**
+Uses explicit replacement valuation when available and `> 0`, falling back to purchase price otherwise:
 
 ```excel
 =LET(
@@ -633,70 +465,21 @@ The inventory table records item name, room/area, category, purchase date, purch
 )
 ```
 
-The logic is deliberately conservative:
+**Portfolio Metrics:**
+- Total Replacement Value: `=SUM(K7:K500)`
+- High-Value Asset Count (`>= $1,000`): `=COUNTIF(K7:K500,">=1000")`
 
-1. Use replacement value when available and greater than zero.
-2. Otherwise fall back to recorded purchase price.
-3. Return blank for unused rows.
+#### `09_HOME_IMPROVEMENT` — Budget Variance & Capitalized Tracking
 
-**Portfolio-level metrics include:**
-
+**Budget Variance & Variance %:**
 ```excel
-=SUM(K7:K500)
+=IF(G7="","",I7-G7)
+```
+```excel
+=IF(OR(G7="",G7=0),"",(I7-G7)/G7)
 ```
 
-for total replacement value, and:
-
-```excel
-=COUNTIF(K7:K500,">=1000")
-```
-
-for the configured high-value asset count used by the workbook.
-
-This creates a more useful inventory than a simple list because the same data can support insurance documentation, replacement planning, and household asset visibility.
-
----
-
-#### 09_HOME_IMPROVEMENT — Budget Variance & Capitalized Improvement Tracking
-
-**Purpose:**
-Separate ordinary home operating expenditure from larger projects that may represent capital improvements or major repairs.
-
-The tracker records project name, area, project classification, start/completion dates, contractor, budget, actual expenditure, permit number, and warranty information. It then converts the project ledger into budget-control and capitalization indicators.
-
-**Budget variance:**
-
-```excel
-=IF(
-    G7="",
-    "",
-    I7-G7
-)
-```
-
-**Variance percentage:**
-
-```excel
-=IF(
-    OR(G7="",G7=0),
-    "",
-    (I7-G7)/G7
-)
-```
-
-The business interpretation is straightforward:
-
-| Result                                       | Interpretation                   |
-| -------------------------------------------- | -------------------------------- |
-| Negative variance                            | Project is below budget          |
-| Zero variance                                | Project is on budget             |
-| Positive variance                            | Project has exceeded budget      |
-| Positive variance above configured threshold | Escalation / over-budget warning |
-
-The source also uses `PARAM_BUDGET_OVER_PCT` as the centralized budget-overrun threshold rather than embedding a fixed percentage in the calculation chain.
-
-**Annual improvement spend:**
-
+**Annual Improvement Spend:**
 ```excel
 =LET(
     target_year, '02_HOME_PROFILE'!$G$9,
@@ -706,8 +489,7 @@ The source also uses `PARAM_BUDGET_OVER_PCT` as the centralized budget-overrun t
 )
 ```
 
-**Capital improvement basis addition:**
-
+**Capital Improvement Basis Addition:**
 ```excel
 =LET(
     target_year, '02_HOME_PROFILE'!$G$9,
@@ -722,18 +504,9 @@ The source also uses `PARAM_BUDGET_OVER_PCT` as the centralized budget-overrun t
 )
 ```
 
-The workbook therefore preserves the distinction between money spent to operate the home and money associated with capital improvement documentation. The latter is surfaced as a separate analytical category rather than silently mixed into ordinary household spending.
+#### `10_ANNUAL_REVIEW` — Cross-Sheet TCO Aggregation
 
----
-
-#### 10_ANNUAL_REVIEW — Cross-Sheet TCO Aggregation
-
-**Purpose:**
-Provide the final decision layer by consolidating mortgage, HOA, household operating expenses, and improvement expenditure into a common annual cost model.
-
-The annual review engine uses the selected review year to pull data from multiple trackers and place the results into a standardized cost-category matrix. The source describes this as the central aggregation engine across five underlying sheets.
-
-**Core aggregation pattern:**
+Aggregates five source sheets for the review year in `$C$3`:
 
 ```excel
 =LET(
@@ -766,27 +539,20 @@ The annual review engine uses the selected review year to pull data from multipl
         '05_HOA_TRACKER'!$G$7:$G$100
     ),
 
-    b_years,
-    '03_MONTHLY_BUDGET'!$J$21:$J$1000,
-
-    b_cats,
-    '03_MONTHLY_BUDGET'!$D$21:$D$1000,
-
-    b_amts,
-    '03_MONTHLY_BUDGET'!$G$21:$G$1000,
+    b_years, '03_MONTHLY_BUDGET'!$J$21:$J$1000,
+    b_cats,  '03_MONTHLY_BUDGET'!$D$21:$D$1000,
+    b_amts,  '03_MONTHLY_BUDGET'!$G$21:$G$1000,
 
     elec_gas,
     SUMIFS(b_amts,b_years,rev_year,b_cats,"Electricity")
-    +
-    SUMIFS(b_amts,b_years,rev_year,b_cats,"Natural Gas"),
+    + SUMIFS(b_amts,b_years,rev_year,b_cats,"Natural Gas"),
 
     water_sewer,
     SUMIFS(b_amts,b_years,rev_year,b_cats,"Water & Sewer"),
 
     trash_net,
     SUMIFS(b_amts,b_years,rev_year,b_cats,"Trash")
-    +
-    SUMIFS(b_amts,b_years,rev_year,b_cats,"Internet"),
+    + SUMIFS(b_amts,b_years,rev_year,b_cats,"Internet"),
 
     routine_maint,
     SUMIFS(b_amts,b_years,rev_year,b_cats,"Maintenance"),
@@ -796,11 +562,9 @@ The annual review engine uses the selected review year to pull data from multipl
 
     other_ops,
     SUMIFS(b_amts,b_years,rev_year,b_cats,"Supplies")
-    +
-    SUMIFS(b_amts,b_years,rev_year,b_cats,"Other"),
+    + SUMIFS(b_amts,b_years,rev_year,b_cats,"Other"),
 
-    imp_years,
-    YEAR('09_HOME_IMPROVEMENT'!$F$7:$F$100),
+    imp_years, YEAR('09_HOME_IMPROVEMENT'!$F$7:$F$100),
 
     capex_paid,
     SUMPRODUCT(
@@ -824,366 +588,153 @@ The annual review engine uses the selected review year to pull data from multipl
 )
 ```
 
-This produces a standardized annual cost vector from otherwise separate operational ledgers.
-
-**Top-level KPI layer:**
-
-```excel
-=SUM(D12:D22)
-```
-
-**True operating sunk cost:**
-
-```excel
-=SUMIF(
-    C12:C22,
-    "Opex (Sunk)",
-    D12:D22
-)
-```
-
-**Equity built through mortgage principal:**
-
-```excel
-=D13
-```
-
-**Capital improvement spend:**
-
-```excel
-=D21
-```
-
-**Average monthly cash outflow:**
-
-```excel
-=B7/12
-```
-
-The result is intentionally not a conventional household expense total. It separates cash leaving the bank account from the economic nature of that cash: operating consumption, equity accumulation, and capital improvement.
+**Top-Level KPI Formulas:**
+- Total Cash Outflow: `=SUM(D12:D22)`
+- True Operating Sunk Cost: `=SUMIF(C12:C22,"Opex (Sunk)",D12:D22)`
+- Equity Built Through Principal: `=D13`
+- Capital Improvement Spend: `=D21`
+- Average Monthly Cash Outflow: `=B7/12`
 
 ---
 
-### Validation Rules
+### Parameter Reference (`02_HOME_PROFILE`)
 
-The workbook uses validation and guard conditions to prevent blank records, invalid date calculations, zero-value divisions, and misleading status outputs.
+| Parameter | Default | Purpose |
+| :--- | ---: | :--- |
+| `PARAM_CURRENCY_SYM` | `$` | Global currency symbol / display convention |
+| `PARAM_MAINT_WARN_DAYS` | `30` | Maintenance due-soon warning window |
+| `PARAM_WARR_WARN_DAYS` | `60` | Warranty expiration warning window |
+| `PARAM_HOA_GRACE_DAYS` | `15` | HOA payment grace period |
+| `PARAM_BUDGET_OVER_PCT` | `10%` | Budget overrun warning threshold |
+| `PARAM_EMERGENCY_MONTHS` | `6` | Suggested emergency reserve holding-cost horizon |
+| `PARAM_ANNUAL_REV_YEAR` | `2026` | Default annual review year |
 
-| Area                | Rule                                                                                               | Error / Guard Behavior                                                           |
-| ------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Home profile        | Core property and financing inputs must be populated before dependent calculations are interpreted | Dependent outputs remain blank or incomplete until required inputs exist         |
-| Dates               | Date-driven calculations only operate when the source date exists                                  | `IF(...="","",...)` prevents false dates                                         |
-| Mortgage            | Principal cannot exceed the remaining balance                                                      | `MIN(...)` caps calculated principal                                             |
-| Mortgage            | Ending balance cannot become negative                                                              | `MAX(0,...)` prevents negative debt                                              |
-| Mortgage            | Empty payment rows must not generate amortization values                                           | Blank-row guard returns blank                                                    |
-| HOA                 | Payment status depends on due date, payment date, and centralized grace-period parameter           | Open / Grace Period / Late states are generated dynamically                      |
-| Maintenance         | Next-due calculation requires a valid previous completion date and frequency                       | Missing source data produces blank output                                        |
-| Maintenance         | Warning window is parameter-driven                                                                 | `PARAM_MAINT_WARN_DAYS` controls `Due Soon`                                      |
-| Warranty            | Warranty status depends on remaining days                                                          | Expired / Expiring Soon / Active                                                 |
-| Warranty            | Warning period is parameter-driven                                                                 | `PARAM_WARR_WARN_DAYS` controls `Expiring Soon`                                  |
-| Inventory           | Replacement valuation may be absent                                                                | Purchase price is used as fallback when a valid replacement value is unavailable |
-| Improvement         | Variance percentage cannot divide by zero                                                          | Blank result when budget is empty or zero                                        |
-| Annual review       | Aggregation is filtered by selected review year                                                    | Only records belonging to the target year are included                           |
-| Currency            | Currency display is centralized                                                                    | `PARAM_CURRENCY_SYM` prevents scattered formatting assumptions                   |
-| Emergency reserve   | Reserve recommendation uses configured holding-cost months                                         | `PARAM_EMERGENCY_MONTHS` controls the target horizon                             |
-| Budget control      | Overrun warning uses a centralized threshold                                                       | `PARAM_BUDGET_OVER_PCT` controls escalation                                      |
-| Formula maintenance | No manual formula dragging should be required                                                      | Excel Tables / dynamic-array architecture extends calculations automatically     |
+---
 
-The source audit reports complete alignment between the planned input fields and implemented input fields: **42/42**, complete alignment between key planned outputs and implemented outputs: **28/28**, and complete closure of the seven global parameters: **7/7**. It also reports that the formulas were statically checked for embedded hardcoded constants, with the intended rules driven through centralized parameters.
+### Validation Rules & Audit Status
 
-### Parameter Reference
+| Area | Rule | Error / Guard Behavior |
+| :--- | :--- | :--- |
+| Home profile | Core property and financing inputs required before interpreting outputs | Dependent outputs remain blank/zero until populated |
+| Dates | Date calculations execute only when source date exists | `IF(...="","",...)` prevents false dates |
+| Mortgage | Principal cannot exceed remaining balance; ending balance cannot go negative | `MIN(...)` caps principal; `MAX(0,...)` prevents negative debt; blank-row guard active |
+| HOA | Payment status depends on due date, paid date, and `PARAM_HOA_GRACE_DAYS` | Dynamic `Open` / `Grace Period` / `Late` states |
+| Maintenance | Next-due requires valid last-completed date and frequency | Blank output on missing source data; `PARAM_MAINT_WARN_DAYS` controls `Due Soon` |
+| Warranty | Status depends on remaining days and `PARAM_WARR_WARN_DAYS` | Dynamic `Expired` / `Expiring Soon` / `Active` states |
+| Inventory | Replacement valuation may be absent | Falls back to purchase price when replacement value is blank or `<= 0` |
+| Improvement | Variance % cannot divide by zero | Blank result when budget is empty or zero |
+| Annual review | Filtered strictly by selected review year (`C3`) | Out-of-year records intentionally excluded |
+| Formula maintenance | Zero manual formula dragging | Excel Tables and dynamic arrays extend automatically |
 
-| Parameter                | Default | Purpose                                          |
-| ------------------------ | ------: | ------------------------------------------------ |
-| `PARAM_CURRENCY_SYM`     |     `$` | Global currency symbol / display convention      |
-| `PARAM_MAINT_WARN_DAYS`  |    `30` | Maintenance due-soon warning window              |
-| `PARAM_WARR_WARN_DAYS`   |    `60` | Warranty expiration warning window               |
-| `PARAM_HOA_GRACE_DAYS`   |    `15` | HOA payment grace period                         |
-| `PARAM_BUDGET_OVER_PCT`  |   `10%` | Budget overrun warning threshold                 |
-| `PARAM_EMERGENCY_MONTHS` |     `6` | Suggested emergency reserve holding-cost horizon |
-| `PARAM_ANNUAL_REV_YEAR`  |  `2026` | Default annual review year                       |
+**Source Implementation Audit Summary:**
 
-All seven parameters are maintained through the dedicated parameter area in `02_HOME_PROFILE`, and the source audit confirms that each parameter has an active downstream reference.
+| Audit Dimension | Result |
+| :--- | ---: |
+| Input-field architecture alignment | **42 / 42 — 100%** |
+| Key output-field implementation alignment | **28 / 28 — 100%** |
+| Global parameter reference closure | **7 / 7 — 100%** |
+| Hardcoded-constant scan | **Passed** |
+
+---
 
 ### Compatibility & Formula Requirements
 
-The workbook is designed primarily for:
+- **Supported environments:** Microsoft 365 desktop Excel (Windows or Mac) and Excel 2021+.
+- **Modern functions used:** `LET`, `MAP`, `LAMBDA`, `XLOOKUP`, `EDATE`, `SUMIFS`, `SUMPRODUCT`, `VSTACK`, and Dynamic Arrays.
+- **Older Excel versions:** Excel 2019 and earlier may display `_xlfn.` prefixes or formula errors due to missing dynamic-array and functional formula support.
 
-* Microsoft 365 desktop Excel on Windows or Mac
-* Modern Excel versions from approximately 2021 onward
+---
 
-The calculation layer relies on modern functions including:
+### Data Dictionary
 
-* `LET`
-* `MAP`
-* `LAMBDA`
-* `XLOOKUP`
-* `EDATE`
-* `SUMIFS`
-* `SUMPRODUCT`
-* `VSTACK`
-* Dynamic arrays
+#### Input Layer
 
-Excel 2019 and earlier may display `_xlfn.` prefixes or formula errors because those environments do not fully support the dynamic-array and modern functional formula architecture used by the workbook.
+| Sheet | Primary Input Data |
+| :--- | :--- |
+| `02_HOME_PROFILE` | Property profile, purchase price, area, ownership dates, financing assumptions, global parameters, emergency contacts |
+| `03_MONTHLY_BUDGET` | Transaction date, category, subcategory, merchant, actual amount, payment method, receipt reference |
+| `04_MORTGAGE_TRACKER` | Payment period, actual payment date, scheduled P&I, actual escrow, extra principal |
+| `05_HOA_TRACKER` | Billing period, fee type, amount due, due date, payment date, amount paid, transaction reference |
+| `06_MAINTENANCE_TRACKER` | Maintenance item, system/area, frequency, last-completed date, responsible person, spend, notes |
+| `07_WARRANTY_TRACKER` | Covered item, purchase/installation date, provider, warranty duration, contract number, contact information |
+| `08_HOME_INVENTORY` | Asset, location, category, purchase date, purchase price, replacement value, brand/model, serial number, receipt reference |
+| `09_HOME_IMPROVEMENT` | Project, area, classification, dates, contractor, budget, actual cost, permit number, warranty date |
+| `10_ANNUAL_REVIEW` | Review year (`C3`) and year-end market value (`C4`) |
 
-### Data Dictionary — Input Layer
+#### Output Layer
 
-| Sheet                    | Primary Input Data                                                                                                         |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| `02_HOME_PROFILE`        | Property profile, purchase price, area, ownership dates, financing assumptions, global parameters, emergency contacts      |
-| `03_MONTHLY_BUDGET`      | Transaction date, category, subcategory, merchant, actual amount, payment method, receipt reference                        |
-| `04_MORTGAGE_TRACKER`    | Payment period, actual payment date, scheduled P&I, actual escrow, extra principal                                         |
-| `05_HOA_TRACKER`         | Billing period, fee type, amount due, due date, payment date, amount paid, transaction reference                           |
-| `06_MAINTENANCE_TRACKER` | Maintenance item, system/area, frequency, last-completed date, responsible person, spend, notes                            |
-| `07_WARRANTY_TRACKER`    | Covered item, purchase/installation date, provider, warranty duration, contract number, contact information                |
-| `08_HOME_INVENTORY`      | Asset, location, category, purchase date, purchase price, replacement value, brand/model, serial number, receipt reference |
-| `09_HOME_IMPROVEMENT`    | Project, area, classification, dates, contractor, budget, actual cost, permit number, warranty date                        |
-| `10_ANNUAL_REVIEW`       | Review year and year-end market value                                                                                      |
+| Sheet | Primary Outputs |
+| :--- | :--- |
+| `02_HOME_PROFILE` | Elapsed ownership days, current mortgage balance, mandatory monthly baseline, emergency reserve suggestion |
+| `03_MONTHLY_BUDGET` | Transaction ID, year/month, annual actual, variance, budget status |
+| `04_MORTGAGE_TRACKER` | Interest, principal, cumulative principal, ending balance, estimated interest savings |
+| `05_HOA_TRACKER` | Payment status, delay days, annual HOA paid, special assessments |
+| `06_MAINTENANCE_TRACKER` | Next due date, days to due, maintenance status, annual maintenance spend, due-soon count |
+| `07_WARRANTY_TRACKER` | Expiration date, days remaining, warranty status, active warranty count, expiring-soon count |
+| `08_HOME_INVENTORY` | Effective replacement value, total replacement value, high-value asset count |
+| `09_HOME_IMPROVEMENT` | Budget variance, variance %, actual spend, capitalized improvement amount |
+| `10_ANNUAL_REVIEW` | Total cost of homeownership, operating sunk cost, equity accumulation, CapEx, monthly average cost |
 
-The source implementation audit confirms that these planned input fields are aligned with the workbook's implemented input regions.
+---
 
-### Data Dictionary — Output Layer
+### Data Maintenance, Protection Rules & Troubleshooting
 
-| Sheet                    | Primary Outputs                                                                                            |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------- |
-| `02_HOME_PROFILE`        | Elapsed ownership days, current mortgage balance, mandatory monthly baseline, emergency reserve suggestion |
-| `03_MONTHLY_BUDGET`      | Transaction ID, year/month, annual actual, variance, budget status                                         |
-| `04_MORTGAGE_TRACKER`    | Interest, principal, cumulative principal, ending balance, estimated interest savings                      |
-| `05_HOA_TRACKER`         | Payment status, delay days, annual HOA paid, special assessments                                           |
-| `06_MAINTENANCE_TRACKER` | Next due date, days to due, maintenance status, annual maintenance spend, due-soon count                   |
-| `07_WARRANTY_TRACKER`    | Expiration date, days remaining, warranty status, active warranty count, expiring-soon count               |
-| `08_HOME_INVENTORY`      | Effective replacement value, total replacement value, high-value asset count                               |
-| `09_HOME_IMPROVEMENT`    | Budget variance, variance %, actual spend, capitalized improvement amount                                  |
-| `10_ANNUAL_REVIEW`       | Total cost of homeownership, operating sunk cost, equity accumulation, Capex, monthly average cost         |
+**Maintenance & Protection Rules:**
+- **Protect the calculation layer:** Edit only designated input fields and tables; do not overwrite calculated columns or dashboard formulas with manual values.
+- **Maintain the SSOT:** Update property facts, financing terms, currency, and warning thresholds in `02_HOME_PROFILE` rather than hard-coding values into individual trackers.
+- **Preserve supporting documentation:** Keep receipt references, invoices, contractor records, permit numbers, serial numbers, and warranty links alongside financial entries in `08_HOME_INVENTORY` and `09_HOME_IMPROVEMENT`.
 
-These output definitions correspond to the source's 28/28 implementation cross-check.
+**Troubleshooting:**
+- **Calculations show `_xlfn.`:** The workbook is open in an older Excel version without dynamic-array support. Open in Microsoft 365 or Excel 2021+.
+- **A tracker shows blank results:** Confirm all required source inputs (especially dates) are populated; blank guards suppress incomplete calculations intentionally.
+- **A maintenance item is not appearing as due:** Verify last-completed date, frequency value, frequency unit (`Months` / `Years`), and `PARAM_MAINT_WARN_DAYS`.
+- **A warranty is already marked `Expired`:** Check the original purchase/installation date and duration; status is strictly date-driven.
+- **An improvement project shows an unexpected over-budget flag:** Check budgeted cost, actual spend, classification, and `PARAM_BUDGET_OVER_PCT`.
+- **Annual Review totals do not match the ledger:** Confirm the review year in `10_ANNUAL_REVIEW!C3` matches the transaction/payment dates in your ledgers.
 
 </details>
 
-## The Business Logic & Methodology
+## Questions, Feedback & Ongoing Product Updates
 
-The workbook is built around a simple operating principle: **record the physical and financial facts once, then let the workbook continuously convert them into decisions**. The goal is not to create another household spreadsheet that merely stores historical transactions. It is to make the financial and operational consequences of homeownership visible early enough to act on them.
+This workbook is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest workflow improvements, report issues, or follow updates through the links below:
 
-* **Variance analysis** compares planned spending with actual spending so budget drift becomes visible while a project or month is still controllable, rather than only after the money has been spent.
-* **Threshold alerting** converts dates into operational priorities. HOA grace periods, maintenance deadlines, warranty expiration windows, and budget overruns become explicit exceptions instead of items that depend on memory.
-* **Amortization analysis** separates mortgage interest from principal repayment, making it possible to distinguish money consumed as financing cost from money that increases homeowner equity.
-* **Opex vs. Capex classification** prevents large improvement projects from distorting the interpretation of ordinary living costs. A major improvement remains visible as cash expenditure while being analyzed separately from recurring operating consumption.
-* **Annual aggregation** consolidates fragmented household records into one decision view, allowing the homeowner to see total cash outflow, operating sunk cost, equity accumulation, capital improvement spending, and average monthly ownership cost together.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open an issue](https://github.com/HyVoid/homeowner-management/issues) using the **Report a bug** issue form in this repository (include the workbook version, affected sheet/workflow area, expected vs. actual result, and reproducible steps).
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-The resulting framework is closer to a lightweight operating control system than a conventional personal expense tracker.
+_Privacy & data-handling reminder: Share anonymized or synthetic examples only. Do not publish raw workbooks, home addresses, mortgage account details, insurance policies, asset serial numbers, receipts, access details, or personal household financial records in public issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—when uncertain, use synthetic data only._
 
-## Daily Operating SOP
+## About Theseus Workshop
 
-The intended operating cadence is event-driven rather than spreadsheet-driven. Users update the relevant tracker when something actually happens, while the workbook continuously recalculates the decision layer.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-### 1. Record the Event
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-| Event                                                     | Update                   |
-| --------------------------------------------------------- | ------------------------ |
-| Mortgage payment                                          | `04_MORTGAGE_TRACKER`    |
-| HOA payment                                               | `05_HOA_TRACKER`         |
-| Electricity / gas / water / internet / household spending | `03_MONTHLY_BUDGET`      |
-| Routine maintenance                                       | `06_MAINTENANCE_TRACKER` |
-| Warranty / service-contract information                   | `07_WARRANTY_TRACKER`    |
-| New household asset                                       | `08_HOME_INVENTORY`      |
-| Renovation / major repair                                 | `09_HOME_IMPROVEMENT`    |
+- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/bfcoqf?utm_source=github&utm_medium=GitHub%20README)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-### 2. Review Exceptions
+### Companion Tools
 
-After entering data, check for:
+If your property or real estate needs expand into adjacent workflows, these related tools follow the same structured Excel decision-support design:
 
-* `Overdue`
-* `Late`
-* `Due Soon`
-* `Expiring Soon`
-* `Over Budget`
-
-No separate refresh workflow is intended for the calculation layer; the workbook is designed to update its calculated outputs automatically.
-
-### 3. Review the Home Dashboard
-
-Use `02_HOME_PROFILE` for the operating snapshot:
-
-* ownership elapsed time
-* current mortgage balance
-* mandatory monthly ownership baseline
-* emergency reserve recommendation
-
-The workbook positions this page as the daily “Home at a Glance” control point.
-
-### 4. Complete the Annual Review
-
-At year-end:
-
-1. Open `10_ANNUAL_REVIEW`.
-2. Confirm the target year in `C3`.
-3. Enter the year-end market value in `C4`.
-4. Review TCO and cost-category composition.
-5. Review operating sunk cost versus equity accumulation and capital improvement spending.
-6. Export the annual review to PDF if a permanent record is required.
-
-The source explicitly defines `C3` as the review-year control and `C4` as the year-end market-value input.
-
-## Data Maintenance & Protection Rules
-
-### Protect the Calculation Layer
-
-Users should primarily edit designated input fields and tables. Calculated columns and dashboard cells should not be manually overwritten.
-
-### Maintain the Single Source of Truth
-
-Property facts, financing assumptions, currency conventions, warning thresholds, emergency-reserve assumptions, and review-year settings belong in the centralized profile/parameter area rather than being re-entered across individual trackers.
-
-### Preserve Supporting Documentation
-
-For assets and improvement projects, retain:
-
-* receipts
-* invoices
-* contractor records
-* permit references
-* warranty information
-* serial numbers
-* other relevant document indexes
-
-The inventory and improvement modules are designed to preserve these references alongside the financial record rather than leaving documentation disconnected from the underlying transaction.
-
-### Do Not Replace the Workbook's Rules with Manual Overrides
-
-The zero-maintenance design depends on standardized tables and centralized parameters. Manually replacing formulas with fixed values can break downstream calculations and weaken the SSOT model. The source explicitly defines zero manual formula dragging and full parameterization as core architecture principles.
-
-## Troubleshooting
-
-### Calculations Show `_xlfn.`
-
-The workbook is likely being opened in an older Excel environment that does not support the required modern functions.
-
-**Recommended action:** use Microsoft 365 or a sufficiently modern Excel release.
-
-### A Tracker Shows Blank Results
-
-Check whether the required source inputs have been populated. Most calculation columns intentionally use blank guards so incomplete records do not generate misleading dates, balances, or statuses.
-
-### A Maintenance Item Is Not Appearing as Due
-
-Check:
-
-1. last-completed date
-2. frequency value
-3. frequency unit
-4. maintenance warning parameter
-
-### A Warranty Is Already Marked `Expired`
-
-Check the calculated expiration date and the original purchase/installation date. The status engine is date-driven rather than manually controlled.
-
-### A Project Shows an Unexpected Over-Budget Result
-
-Check:
-
-1. project budget
-2. actual expenditure
-3. selected project classification
-4. configured `PARAM_BUDGET_OVER_PCT`
-
-### Annual Review Does Not Match the Ledger
-
-Check the selected review year first. The annual review is a year-filtered aggregation layer, so records outside the selected year are intentionally excluded.
-
-## Validation & Audit Status
-
-The source implementation includes a final cross-validation layer covering architecture, data dictionary, formulas, and global parameters.
-
-| Audit Dimension                           |                               Result |
-| ----------------------------------------- | -----------------------------------: |
-| Input-field architecture alignment        |                   **42 / 42 — 100%** |
-| Key output-field implementation alignment |                   **28 / 28 — 100%** |
-| Global parameter reference closure        |                     **7 / 7 — 100%** |
-| Hardcoded-constant scan                   | **Passed according to source audit** |
-
-The source therefore describes the workbook as having a closed implementation chain from planned fields → input tables → calculation layer → dashboard outputs.
-
-## Important Limitations
-
-This workbook is a **decision-support and operating-control tool**. It should not be treated as a replacement for:
-
-* lender-provided mortgage statements or official payoff calculations
-* professional accounting systems
-* insurance policies or insurer valuation procedures
-* legal advice
-* tax advice
-* official property valuation
-* contractor or engineering documentation
-
-In particular, the mortgage extra-payment interest-savings indicator is explicitly described in the source as a **simplified financial approximation**, not a lender-calculated payoff quote.
-
-Similarly, the capital-improvement tracking layer preserves project expenditure and classification for analytical/documentation purposes; users should independently confirm applicable tax treatment with a qualified professional.
-
-
----
-## Other Tools in This Series
-
-The workbook belongs to a broader family of practical Excel decision-support tools focused on replacing fragmented manual workflows with structured operating systems.
-
-Related tools in the series may cover areas such as:
-
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning execution tracking weighted performance evaluation and management reporting into one continuous operational workflow.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Is the organization burning through annual workforce capacity faster than planned and which departments need intervention before overtime costs spiral? — Consolidate payroll spending annual contracted hours overtime ratios and workforce utilization into one cross-department capacity planning framework.
-* **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
-* **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — What is a defensible, auditable bid price for this commercial MEP project? — Estimate and track commercial MEP project costs from takeoff to final bid submission.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — How will my construction project's cash flow and planned progress unfold over time based on the schedule? — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
-
-Each tool follows the same general design philosophy: **centralize assumptions, record operational facts once, automate calculations, and surface decisions rather than merely storing data.**
-
-## Questions, Feedback & Product Updates
-
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
-
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
-
-## Privacy & Data Handling Notice
-
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
-
-Do not publish home addresses, mortgage account details, insurance policies, asset serial numbers, receipts, access details, or personal household financial records. Use fictional property assumptions and synthetic expenses.
-
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+- **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — For homeowners who rent out a unit or transition a property into a rental portfolio, converting booking records into live occupancy status, vacancy intelligence, and turnover alerts.
+- **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — For homeowners serving on an HOA board or managing community-level funds, categorizing HOA transactions and generating transparent budget variance reports.
+- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — For major phased renovations or residential builds, converting construction schedules and bid items into automated S-curves and time-phased cash-flow forecasts.
 
 ## License
 
-This repository/documentation should be distributed according to the license terms selected for the underlying workbook and project.
+- **Repository documentation and public repository files:** Distributed under the **Apache License 2.0** (as indicated by the repository license terms).
+- **Commercial Excel Workbook (`.xlsx`):** Distributed separately through Theseus Workshop under its applicable commercial template license terms. Redistribution or resale of the original `.xlsx` workbook, formulas, or derivative commercial copies is governed by those commercial terms rather than Apache 2.0.
 
-If the workbook is sold as a commercial template, redistribution of the original workbook, formulas, or derivative commercial copies should follow the applicable commercial license terms.
+## Stay Connected with Theseus Workshop
 
-## Final Note
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
 
-The central idea behind this workbook is simple:
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
 
-> **Homeownership should be managed as an operating system, not just a collection of bills.**
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
 
-A mortgage has an interest component and an equity component.
-A maintenance checklist has deadlines and failure risks.
-A warranty has an expiration window.
-A renovation has both cash impact and potentially different economic treatment from ordinary household spending.
-
-By bringing those dimensions into one structured workflow, the workbook gives a first-year homeowner a repeatable way to answer four practical questions:
-
-1. **What did owning this home actually cost me?**
-2. **How much of my cash outflow became equity or improvements?**
-3. **What operational risks need attention now?**
-4. **What should I change before the next year begins?**
-
-That is the purpose of the system: not to make homeownership accounting more complicated, but to make the important decisions harder to miss.
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your first-year homeownership planning clearer, smoother, and more rewarding.
