@@ -700,7 +700,7 @@ This workbook is maintained and improved through practical use and user feedback
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open an issue](https://github.com/HyVoid/homeowner-management/issues) using the **Report a bug** issue form in this repository (include the workbook version, affected sheet/workflow area, expected vs. actual result, and reproducible steps).
+- **Report a bug or issue:** [Open an issue](https://github.com/HyVoid/homeowner-management/issues/new?template=bug-report.yml) using the **Report a bug** issue form in this repository (include the workbook version, affected sheet/workflow area, expected vs. actual result, and reproducible steps).
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy & data-handling reminder: Share anonymized or synthetic examples only. Do not publish raw workbooks, home addresses, mortgage account details, insurance policies, asset serial numbers, receipts, access details, or personal household financial records in public issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—when uncertain, use synthetic data only._
