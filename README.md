@@ -720,7 +720,7 @@ If your property or real estate needs expand into adjacent workflows, these rela
 
 - **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — For homeowners who rent out a unit or transition a property into a rental portfolio, converting booking records into live occupancy status, vacancy intelligence, and turnover alerts.
 - **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — For homeowners serving on an HOA board or managing community-level funds, categorizing HOA transactions and generating transparent budget variance reports.
-- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — For major phased renovations or residential builds, converting construction schedules and bid items into automated S-curves and time-phased cash-flow forecasts.
+- **[Construction-Cash-Flow-schedule](https://github.com/HyVoid/Construction-Cash-Flow-schedule)** — For major phased renovations or residential builds, converting construction schedules and bid items into automated S-curves and time-phased cash-flow forecasts.
 
 ## License
 
